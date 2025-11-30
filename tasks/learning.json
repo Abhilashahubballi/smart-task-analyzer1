@@ -1,0 +1,11 @@
+{
+  "weights": {
+    "urgency": 0.5,
+    "importance": 0.3,
+    "effort": 0.1,
+    "dependency": 0.1
+  },
+  "useful": [
+    "Fix login bug"
+  ]
+}

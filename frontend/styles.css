@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+.container { max-width: 1100px; margin: auto; }
+.columns { display:flex; gap:20px; }
+.left { flex:1; }
+.right { flex:1; }
+textarea { width:100%; height:200px; }
+#results .card { border-radius:6px; padding:10px; margin:8px 0; }
+.high { background:#ffdddd; }
+.medium { background:#fff6dd; }
+.low { background:#ddffdd; }
+.controls { margin:8px 0; }
+#matrix { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.matrix-cell { border:1px solid #ccc; padding:8px; min-height:60px; }
+/* frontend commit */ 

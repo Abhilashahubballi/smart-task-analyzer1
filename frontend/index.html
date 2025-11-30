@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Smart Task Analyzer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Task Analyzer</h1>
+    <div class="columns">
+      <div class="left">
+        <h2>Input Tasks</h2>
+        <textarea id="taskInput" placeholder='Paste JSON array of tasks here'></textarea>
+        <div class="controls">
+          <select id="strategy">
+            <option value="smart">Smart Balance</option>
+            <option value="fast">Fastest Wins</option>
+            <option value="impact">High Impact</option>
+            <option value="deadline">Deadline Driven</option>
+          </select>
+          <button id="analyzeBtn">Analyze Tasks</button>
+        </div>
+        <h3>Add Single Task</h3>
+        <form id="addForm">
+          <input id="title" placeholder="Title" required>
+          <input id="due_date" placeholder="Due date (YYYY-MM-DD)" required>
+          <input id="importance" type="number" min="1" max="10" placeholder="Importance (1-10)">
+          <input id="hours" type="number" min="0" placeholder="Estimated hours">
+          <input id="deps" placeholder="Dependencies (comma separated IDs or titles)">
+          <button type="submit">Add to Input</button>
+        </form>
+      </div>
+      <div class="right">
+        <h2>Results</h2>
+        <div id="meta"></div>
+        <div id="results"></div>
+        <h3>Dependency Graph</h3>
+        <div id="depWarning"></div>
+        <svg id="depGraph" width="100%" height="200"></svg>
+
+        <h3>Eisenhower Matrix</h3>
+        <div id="matrix"></div>
+
+        <h3>Feedback</h3>
+        <button id="usefulBtn">Mark top suggestion as useful</button>
+      </div>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
